@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Generated Sitemap for pikip.pl
+  Generated: 2026-03-29
+  Based on: URLs discovered via Google search index
+  Action required: Deploy to https://pikip.pl/sitemap.xml
+                   Add to robots.txt: Sitemap: https://pikip.pl/sitemap.xml
+                   Submit to Google Search Console and Bing Webmaster Tools
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- ======================== -->
+  <!-- HOMEPAGE                 -->
+  <!-- ======================== -->
+  <url>
+    <loc>https://pikip.pl/</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pikip.pl/"/>
+  </url>
+
+  <!-- ======================== -->
+  <!-- STATIC / KEY PAGES       -->
+  <!-- ======================== -->
+  <url>
+    <loc>https://pikip.pl/o-nas</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://pikip.pl/kontakt</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://pikip.pl/polityka-prywatnosci</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- ======================== -->
+  <!-- ARCHIVE / CATEGORY PAGES -->
+  <!-- ======================== -->
+  <url>
+    <loc>https://pikip.pl/wpisy</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ======================== -->
+  <!-- ARTICLES — 2026          -->
+  <!-- ======================== -->
+  <url>
+    <loc>https://pikip.pl/placa-minimalna-2026-4806-zl-brutto-ile-wynosi-netto-i-jakie-sa-koszty-pracodawcy/</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://pikip.pl/jawnosc-wynagrodzen-2026-obowiazki-pracodawcy-widelki-placowe-i-raportowanie-luki-placowej/</loc>
+    <lastmod>2026-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://pikip.pl/kto-bedzie-musial-wystawic-faktury-w-krajowym-systemie-e-faktur-ksef/</loc>
+    <lastmod>2026-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://pikip.pl/umowy-b2b-a-umowy-o-prace-jak-bezpiecznie-dobrac-forme-wspolpracy/</loc>
+    <lastmod>2026-02-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://pikip.pl/oplata-prolongacyjna-jak-obnizyc-koszty-firmy-przy-odroczeniu-zobowiazan-podatkowych/</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
